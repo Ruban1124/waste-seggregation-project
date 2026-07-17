@@ -1,0 +1,20 @@
+{
+    "model_version": "2.0.0",
+    "training_date": "2026-07-17 00:05:05",
+    "classes": [
+        "cardboard",
+        "glass",
+        "metal",
+        "paper",
+        "plastic",
+        "trash",
+        "unknown"
+    ],
+    "dataset_version": "1.0",
+    "epochs": 20,
+    "weighted_f1": 0.8659289870813706,
+    "best_val_loss": 0.39186209440231323,
+    "confidence_threshold": 0.7,
+    "backbone": "MobileNetV2",
+    "is_production_ready": true
+}
